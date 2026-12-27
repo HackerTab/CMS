@@ -1,0 +1,7 @@
+:root { color-scheme: light dark; --ink: light-dark(#172a3a,#e6eef2); --paper: light-dark(#f7fafb,#101a22); --mark: light-dark(#14655b,#72cbbd); }
+body { margin: 0 auto; max-width: 46rem; padding: 1rem; background: var(--paper); color: var(--ink); font: 1rem/1.6 Georgia, serif; }
+header { display: flex; justify-content: space-between; gap: 1rem; border-bottom: 3px double var(--mark); }
+input, textarea, select, button { font: inherit; padding: .4rem .6rem; margin: .2rem 0; }
+input:not([type=email]):not([type=password]), textarea { width: 100%; box-sizing: border-box; }
+button { cursor: pointer; border: 1px solid var(--mark); background: none; color: var(--mark); }
+li button { border: 0; text-align: left; } [role=alert] { color: light-dark(#a11,#f99); }

@@ -1,0 +1,4 @@
+{ "name": "educms", "private": true, "engines": { "node": "24.x" },
+  "scripts": {
+    "heroku-postbuild": "npm install --prefix server && npm install --prefix web --include=dev && npm run build --prefix web",
+    "start": "node server/app.js", "test": "node --test tests/api.test.js" } }
